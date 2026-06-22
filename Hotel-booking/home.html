@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calder House</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="hotel-home-pg.css">
+    <link rel="stylesheet" href="popup_form.css">
+</head>
+<body>
+    <!-- Header or navigation bar -->
+     <nav class="nav-container">
+        <div class="calder-house-tg">
+            <h1 class="calder">Calder</h1>
+            <h1 class="house">House</h1>
+        </div>
+        <div class="room-and-about">
+            <ul>
+                <li><a href="#available-rooms">Rooms</a></li>
+                <li><a href="#rating-and-room-div">About</a></li>
+            </ul>
+        </div>
+        <div class="booking-cart">
+            <a href="booking.html">My Bookings</a>
+            <span class="no-of-booking">0</span>
+        </div>
+    </nav>
+    <!-- ABOUT US -->
+    <div class="about-us-div-container">
+        <p>EST . 1968 A NINE . ROOM HOUSE</p>
+        <h1>Stay somewhere that <br> <em>remembers your name.</em></h1>
+        <h3>Calder House nine rooms, a courtyard garden,and a <br> front desk that's never. Pick your dates below to see <br> what's open</h3>
+    </div>
+
+    <!-- RATING AND ROOMS -->
+
+    <div class="rating-and-room-div" id="rating-and-room-div">
+        <div class="brief-intro-about-room">
+            <p>Every room opens onto the garden or the street, never a <br> hallway. We keep the house small on purpose — nine rooms <br> means the person who checks you in is the same one who <br> remembers how you take your coffee.</p>
+        </div>
+        <div class="room-rating-established">
+            <div class="total-room">
+                <h1>9</h1>
+                <p>TOTAL ROOMS</p>
+            </div>
+            <div class="avg-rating">
+                <h1>4.7</h1>
+                <p>AVG. RATING</p>
+            </div>
+            <div class="established">
+                <h1>1968</h1>
+                <p>ESTABLISHED</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="rooms-container " id="available-rooms">
+        <div class="room-tg-div" >
+            <h1 class="room-tg">Available rooms</h1>
+        </div>
+        <div class="rooms-div">
+            <!-- <div class="each-room">
+                <img src="imgNo1.png" alt="">
+                <h1 class="room-name">The Studio</h1>
+                <p class="room-view">GARDEN</p>
+                <h6 class="room-intro">A quiet room facing the coutyard, with a <br> daybed nook and writing desk by the window</h6>
+                <div class="beds-size">
+                    <p>Queen bed</p>
+                    <p>24 m</p>
+                    <p>Sleeps 2</p>
+                </div>
+                <hr>
+                <div class="price-and-reserved-btn">
+                    <h1>$145 <span class="per-night">/ night</span></h1>
+                    <button class = "reserve">Reserve</button>
+                </div>
+            </div> -->
+        </div>
+    </div>
+
+    <!-- POPPING UP FORM -->
+    <div class="popup-overlay">
+        <!-- <div class="form-container">
+            <div class="reverse-room-name-remove-popup-btn">
+                <h1>Reserve The Studio</h1>
+                <button onclick="removePopup()">X</button>
+            </div>
+            <div class="name-input">
+                <label for="">Full name</label>
+                <input type="text" required>
+            </div>
+            <div class="email-and-number">
+                <div class="gmail-div">
+                    <label for="">Email</label>
+                    <input type="email">
+                </div>
+                <div class="phone-div">
+                    <label for="">Phone</label>
+                    <input type="number">
+                </div>
+
+
+            </div>
+            <div class="check-in-and-check-out">
+                <div class="check-in-div">
+                    <label for="">Check in</label>
+                    <input type="date">
+                </div>
+                <div class="check-out-div">
+                    <label for="">Check out</label>
+                    <input type="date">
+                </div>
+
+            </div>
+            <div class="guest">
+                <label for="">Guest</label>
+                <input type="number">
+            </div>
+            <button class="confirm-reservation">Confirm reservation</button>
+        </div> -->
+    </div>
+
+    <div class="footer-container">
+        <div class="house-desk-policies">
+            <div class="calder-house-footer">
+                <h1>Calder House</h1>
+                <p>118 Linden Row, on quiet end of the street <br> Nine rooms,one teo stays the same.</p>
+            </div>
+            <div class="front-desk">
+                <h3>FRONT DESK</h3>
+                <span>open 7am-11pm</span>
+                <p>desk@Calderhouse.example</p>
+                <p>(555)014-2210</p>
+            </div>
+            <div class="policies">
+                <h3>POLICIES</h3>
+                <P>Check-in by 7am</P>
+                <p>Check-out by 11pm</p>
+            </div>
+        </div>
+
+        <hr>
+
+        <div class="build-demo">
+            <span>© 1968–2026 Calder House</span>
+            <span>This is a demo booking flow — no payment is collected.</span>
+        </div>
+
+    </div>
+
+    <script src="hotel-booking.js"></script>
+</body>
+</html>

@@ -1,0 +1,251 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* POPUP OVERLAY */
+.popup-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    justify-content: center;
+    align-items: center;
+    background: rgba(0, 0, 0, 0.45);
+    padding: 20px;
+    z-index: 999;
+}
+
+.popup-overlay.active {
+    display: flex;
+}
+
+/* POPUP BOX */
+.form-container {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 520px;
+    max-height: 90vh;
+    overflow-y: auto;
+    background-color: #FFFEFB;
+    border: 1px solid rgba(22, 35, 31, 0.15);
+    border-radius: 1.2rem;
+    padding: 22px;
+    box-shadow: 0 18px 45px rgba(0, 0, 0, 0.25);
+}
+
+/* TOP TITLE + CLOSE */
+.reverse-room-name-remove-popup-btn {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 18px;
+}
+
+.reverse-room-name-remove-popup-btn h1 {
+    font-size: 1.6rem;
+    color: #16231F;
+}
+
+.reverse-room-name-remove-popup-btn button {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    border: none;
+    font-size: 1.4rem;
+    cursor: pointer;
+    background: #f1e3cf;
+    color: #16231F;
+    transition: 0.3s;
+}
+
+.reverse-room-name-remove-popup-btn button:hover {
+    background: #C27A2C;
+    color: white;
+}
+
+/* INPUT SECTIONS */
+.name-input,
+.guest {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.name-input label,
+.guest label,
+.email-and-number label,
+.check-in-and-check-out label {
+    margin-bottom: 7px;
+    font-size: 1rem;
+    font-weight: 600;
+    color: #31413b;
+}
+
+.name-input input,
+.guest input,
+.email-and-number input,
+.check-in-and-check-out input {
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 0.8rem;
+    border: 1px solid rgba(22, 35, 31, 0.25);
+    outline: none;
+    font-size: 1rem;
+    background: #fffdf8;
+    transition: 0.3s;
+}
+
+.name-input input:focus,
+.guest input:focus,
+.email-and-number input:focus,
+.check-in-and-check-out input:focus {
+    border-color: #C27A2C;
+    box-shadow: 0 0 0 3px rgba(194, 122, 44, 0.18);
+}
+
+/* TWO COLUMN FIELDS */
+.email-and-number,
+.check-in-and-check-out {
+    display: flex;
+    gap: 16px;
+    width: 100%;
+    margin-top: 16px;
+}
+
+.gmail-div,
+.phone-div,
+.check-in-div,
+.check-out-div {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.guest {
+    margin-top: 16px;
+}
+
+/* BUTTON */
+.confirm-reservation {
+    width: 100%;
+    margin-top: 24px;
+    padding: 14px;
+    border-radius: 2rem;
+    border: none;
+    font-size: 1.1rem;
+    font-weight: 600;
+    background: #16231F;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.confirm-reservation:hover {
+    background: #C27A2C;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(194, 122, 44, 0.35);
+}
+
+/* TABLET */
+@media (max-width: 768px) {
+    .popup-overlay {
+        padding: 16px;
+        align-items: center;
+    }
+
+    .form-container {
+        max-width: 460px;
+        padding: 20px;
+        border-radius: 1rem;
+    }
+
+    .reverse-room-name-remove-popup-btn h1 {
+        font-size: 1.4rem;
+    }
+
+    .email-and-number,
+    .check-in-and-check-out {
+        gap: 12px;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+    .popup-overlay {
+        padding: 12px;
+    }
+
+    .form-container {
+        max-width: 94%;
+        max-height: 88vh;
+        padding: 18px;
+    }
+
+    .reverse-room-name-remove-popup-btn {
+        margin-bottom: 14px;
+    }
+
+    .reverse-room-name-remove-popup-btn h1 {
+        font-size: 1.25rem;
+    }
+
+    .reverse-room-name-remove-popup-btn button {
+        width: 36px;
+        height: 36px;
+        font-size: 1.2rem;
+    }
+
+    .email-and-number,
+    .check-in-and-check-out {
+        flex-direction: column;
+        gap: 12px;
+        margin-top: 14px;
+    }
+
+    .name-input label,
+    .guest label,
+    .email-and-number label,
+    .check-in-and-check-out label {
+        font-size: 0.95rem;
+        margin-bottom: 6px;
+    }
+
+    .name-input input,
+    .guest input,
+    .email-and-number input,
+    .check-in-and-check-out input {
+        padding: 11px 12px;
+        font-size: 0.95rem;
+        border-radius: 0.7rem;
+    }
+
+    .guest {
+        margin-top: 14px;
+    }
+
+    .confirm-reservation {
+        margin-top: 20px;
+        padding: 13px;
+        font-size: 1rem;
+    }
+}
+
+/* SMALL MOBILE */
+@media (max-width: 400px) {
+    .form-container {
+        max-width: 96%;
+        padding: 15px;
+    }
+
+    .email-and-number,
+    .check-in-and-check-out {
+        gap: 10px;
+    }
+
+    .confirm-reservation {
+        margin-top: 16px;
+    }
+}
